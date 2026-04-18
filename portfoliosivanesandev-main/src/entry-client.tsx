@@ -1,0 +1,9 @@
+import { createRoot } from 'react-dom/client'
+import { RouterProvider } from '@tanstack/react-router'
+import { getRouter } from './router'
+
+const router = getRouter()
+
+createRoot(document.getElementById('app')!).render(
+  <RouterProvider router={router} />,
+)
